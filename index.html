@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROTISERÍA EL SABOR - Tu Pedido Online</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="https://wa.me/5491100000000" target="_blank" class="whatsapp-float d-lg-none" style="z-index: 2000;">
+        <i class="fab fa-whatsapp"></i>
+        <span id="badge-celular" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="display:none;">0</span>
+    </a>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom sticky-top shadow-lg py-3 navbar-glow">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <div class="logo-text">
+                    <span class="fs-4 fw-bold text-white">ROTISERÍA <span class="text-orange">EL SABOR</span></span>
+                    <small class="d-block text-muted-custom">Sabor Casero y Calidad Superior</small>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white-custom" href="#combos">Combos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-custom" href="#menu-completo">Menú</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-custom" href="#contacto-directo">Contacto</a></li>
+                    <li class="nav-item d-lg-none">
+                        <a class="nav-link text-orange fw-bold" href="https://wa.me/5491100000000" target="_blank">
+                            <i class="fab fa-whatsapp me-1"></i> PEDIR
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center text-white d-flex align-items-center justify-content-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold text-shadow">¡Tu comida casera, al instante!</h1>
+            <p class="lead text-shadow">Sabores auténticos de nuestra cocina a tu mesa.</p>
+            <a href="#menu-completo" class="btn btn-neon-orange btn-lg fw-bold rounded-pill mt-3">
+    <i class="fas fa-utensils me-2"></i>VER MENÚ COMPLETO
+</a>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-8">
+                <section id="combos" class="mb-5">
+                    <h2 class="section-title text-orange mb-4"><i class="fas fa-fire me-2"></i> COMBOS Y PROMOCIONES</h2>
+                    <div class="row" id="contenedor-combos">
+                        </div>
+                </section>
+
+                <section id="menu-completo">
+                    <h2 class="section-title text-orange mb-4"><i class="fas fa-utensils me-2"></i> MENÚ COMPLETO</h2>
+                    <div class="row" id="contenedor-menu">
+                        </div>
+                </section>
+            </div>
+
+            <div class="col-lg-4 mt-5 mt-lg-0">
+        <div class="carrito-container sticky-top" style="top: 100px;">
+                        <h5 class="text-center fw-bold mb-3 border-bottom border-secondary pb-2">TU PEDIDO</h5>
+                        <ul id="lista-carrito" class="list-group list-group-flush mb-3 bg-transparent">
+                            </ul>
+                        <div class="d-flex justify-content-between fw-bold fs-4 text-white">
+                            <span>TOTAL:</span>
+                            <span class="text-orange">$<span id="total-precio">0</span></span>
+                        </div>
+                        <button id="btn-pedir" class="btn btn-red w-100 mt-4 py-3 rounded-pill shadow">
+                            PEDIR POR WHATSAPP
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="contacto-directo" class="bg-dark-secondary py-5 text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-3 text-white">¿Tenés una consulta?</h2>
+            <p class="lead mb-4 text-muted-custom">Estamos en línea para ayudarte a elegir tu próximo plato favorito.</p>
+            <a href="https://wa.me/5491100000000" target="_blank" class="btn btn-red btn-lg px-5 shadow-sm rounded-pill">
+                <i class="fab fa-whatsapp me-2"></i> CHATEAR AHORA
+            </a>
+        </div>
+    </section>
+
+    <footer class="custom-footer py-5 mt-5">
+    <div class="container">
+        <div class="row text-center text-md-start">
+            
+            <div class="col-md-4 mb-4">
+                <h5 class="text-orange mb-3">EL SABOR</h5>
+                <p class="text-muted-custom">
+                    Pasión por la comida casera. <br>
+                    Llevamos el mejor sabor directo a tu mesa con ingredientes frescos y calidad premium.
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h5 class="text-orange mb-3">CONTACTO & HORARIOS</h5>
+                <p class="text-muted-custom">
+                    <i class="fas fa-map-marker-alt text-orange me-2"></i> Av. Siempre Viva 123, Buenos Aires<br>
+                    <i class="fas fa-clock text-orange me-2"></i> Martes a Domingos: 19:00 a 23:30 hs<br>
+                    <i class="fas fa-phone text-orange me-2"></i> +54 9 11 0000-0000
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-4 text-center">
+                <h5 class="text-orange mb-3">SÍGUENOS</h5>
+                <div class="social-icons">
+                    <a href="https://instagram.com/tu_rotiseria" target="_blank" class="me-3 fs-2">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://facebook.com/tu_rotiseria" target="_blank" class="me-3 fs-2">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/5491100000000" target="_blank" class="fs-2">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-secondary my-4">
+
+        <div class="row">
+            <div class="col text-center">
+                <p class="text-muted-custom small mb-0">
+                    &copy; 2024 Rotisería El Sabor - Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
